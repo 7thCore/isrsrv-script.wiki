@@ -330,3 +330,9 @@ Existing users need to update the script and execute the following parameters to
 
 - -rebuild_update_script
 - -rebuild_services
+
+-------------------------
+
+[[Home]]
+
+-------------------------
