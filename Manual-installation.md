@@ -1,4 +1,4 @@
-**Required packages**
+# Required packages
 
 - xvfb
 
@@ -24,7 +24,7 @@
 
 -------------------------
 
-**Debian based distro users**
+# Debian based distro users
 
 Do yourself a favor and don't install wine from the official distro's repository. Go to the wine wiki and add the repository for your distro. The packages in the distro repositories are out of date. Also install winetricks.
 
@@ -89,7 +89,7 @@ sudo apt-get install bash coreutils sudo grep sed gawk curl rsync findutils cabe
 
 -------------------------
 
-**Installation:**
+# Installation
 
 Log in to your server with ssh and execute:
 
@@ -144,7 +144,7 @@ loginctl enable-linger isrsrv
 systemctl start user@$(id -u isrsrv).service
 ```
 
-Login to the isrsrv user and start the script configuration
+# User login and script configuration
 
 ```
 sudo -i -u isrsrv
