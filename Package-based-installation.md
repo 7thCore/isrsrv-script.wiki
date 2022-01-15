@@ -1,4 +1,4 @@
-**Debian based distro users**
+# Debian based distro users
 
 Do yourself a favor and don't install wine from the official distro's repository. Go to the wine wiki and add the repository for your distro. The packages in the distro repositories are out of date. Also install winetricks.
 
@@ -55,7 +55,7 @@ sudo chmod +x /usr/local/bin/winetricks
 
 -------------------------
 
-**Install the package**
+# Install the package
 
 Download the package from the releases tab and install it:
 
@@ -75,7 +75,7 @@ All the required packages are listed as dependacies in the script package and th
 
 -------------------------
 
-Login to the isrsrv user and start the script configuration
+# Login to the isrsrv user and start the script configuration
 
 ```
 sudo -i -u isrsrv
