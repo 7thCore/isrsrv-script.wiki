@@ -17,6 +17,6 @@ This script creates a new non-sudo enabled user.. It installs systemd services f
 
 [[Package based installation]]
 
-[[Manual instalaltion]]
+[[Manual installation]]
 
 -------------------------
