@@ -1,3 +1,5 @@
+# Available commands
+
 | Command | Description |
 | ------- | ----------- |
 | Basic script commands: ||
