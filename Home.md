@@ -1,4 +1,4 @@
-# isrsrv-script
+# IsRSrv Script
 Bash script for running Interstellar Rift on a linux server with the help of the wine compatibility layer.
 
 -------------------------
