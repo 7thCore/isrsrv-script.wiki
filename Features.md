@@ -1,3 +1,5 @@
+# Features
+
 - auto backups
 
 - auto updates
