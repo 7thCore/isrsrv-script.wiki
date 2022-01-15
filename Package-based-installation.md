@@ -59,6 +59,8 @@ sudo chmod +x /usr/local/bin/winetricks
 
 Download the package from the releases tab and install it:
 
+Arch users will have to install steamcmd from the aur before attempting to install the package.
+
 - Arch based distro:
 
 ```
