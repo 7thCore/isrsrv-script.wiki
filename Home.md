@@ -9,7 +9,7 @@ This script creates a new non-sudo enabled user.. It installs systemd services f
 
 -------------------------
 
-# Table of contents
+**Table of contents**
 
 [[Features]]
 
@@ -24,6 +24,16 @@ This script creates a new non-sudo enabled user.. It installs systemd services f
 [[Package based installation]]
 
 [[Manual installation]]
+
+[[Script configuration]]
+
+[[Tmpfs configuration]]
+
+[[Steam configuration]]
+
+[[Discord configuration]]
+
+[[Email configuration]]
 
 [[Changelog]]
 
