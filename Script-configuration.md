@@ -4,8 +4,9 @@ There's really not much to do with the first configuration of the script appart 
 
 # User login and script configuration
 
+Login to the isrsrv user, run the script and follow the instructions:
+
 ```
-sudo -i -u isrsrv
 isrsrv-script install
 ```
 
