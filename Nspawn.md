@@ -263,6 +263,16 @@ That should be it. Now you can log in the container with executing `maxhinectl s
 
 [[Manual installation]]
 
+[[Script configuration]]
+
+[[Tmpfs configuration]]
+
+[[Steam configuration]]
+
+[[Discord configuration]]
+
+[[Email configuration]]
+
 [[Changelog]]
 
 [[Nspawn]]
