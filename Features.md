@@ -1,5 +1,3 @@
-# Features
-
 - auto backups
 
 - auto updates
@@ -48,6 +46,24 @@
 
 -------------------------
 
-[[Home]]
+# Table of contents
+
+[[Features]]
+
+[[Available commands]]
+
+[[Required packages]]
+
+[[Pre-installation (Arch based)]]
+
+[[Pre-installation (Debian based)]]
+
+[[Package based installation]]
+
+[[Manual installation]]
+
+[[Changelog]]
+
+[[Nspawn]]
 
 -------------------------
