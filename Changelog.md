@@ -14,6 +14,8 @@
 
 - Packages have dependancies listed that will be auto installed with the package
 
+-------------------------
+
 # Update 2020-12-09
 
 - install_packages will now install wine-stable instead of wine-staging for Ubuntu and Debian
@@ -333,6 +335,24 @@ Existing users need to update the script and execute the following parameters to
 
 -------------------------
 
-[[Home]]
+# Table of contents
+
+[[Features]]
+
+[[Available commands]]
+
+[[Required packages]]
+
+[[Pre-installation (Arch based)]]
+
+[[Pre-installation (Debian based)]]
+
+[[Package based installation]]
+
+[[Manual installation]]
+
+[[Changelog]]
+
+[[Nspawn]]
 
 -------------------------
