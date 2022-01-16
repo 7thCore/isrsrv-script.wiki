@@ -1,4 +1,4 @@
-# Available commands
+# Script commands
 
 | Command | Description |
 | ------- | ----------- |
@@ -50,6 +50,24 @@
 
 -------------------------
 
-[[Home]]
+# Table of contents
+
+[[Features]]
+
+[[Available commands]]
+
+[[Required packages]]
+
+[[Pre-installation (Arch based)]]
+
+[[Pre-installation (Debian based)]]
+
+[[Package based installation]]
+
+[[Manual installation]]
+
+[[Changelog]]
+
+[[Nspawn]]
 
 -------------------------
