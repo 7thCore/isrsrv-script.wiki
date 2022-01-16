@@ -4,7 +4,7 @@ This is optional. You can skip this and the script will use it's default values 
 
 # Using the script
 
-Run the script  and follow the instructions:
+Login to the isrsrv user, run the script and follow the instructions:
 
 ```
 isrsrv install_discord
