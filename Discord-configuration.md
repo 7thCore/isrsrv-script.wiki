@@ -1,3 +1,7 @@
+This is optional. You can skip this and the script will use it's default values (discord being disabled).
+
+-------------------------
+
 # Using the script
 
 Run the script  and follow the instructions:
