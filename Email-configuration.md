@@ -1,3 +1,7 @@
+This is optional. You can skip this and the script will use it's default values (email integration being disabled).
+
+-------------------------
+
 # Using the script
 
 To use the email function for instance with a gmail account you have to enable two factor authentication on gmail and then create an application password for it.
