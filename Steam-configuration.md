@@ -1,8 +1,8 @@
-# Using the script
-
 This is optional. You can skip this and the script will use it's default values (SteamCMD being disabled).
 
 -------------------------
+
+# Using the script
 
 Run the script  and follow the instructions:
 
