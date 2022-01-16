@@ -1,7 +1,3 @@
--------------------------
-
-**Table of contents**
-
 [[Features]]
 
 [[Available commands]]
@@ -29,5 +25,3 @@
 [[Changelog]]
 
 [[Nspawn]]
-
--------------------------
