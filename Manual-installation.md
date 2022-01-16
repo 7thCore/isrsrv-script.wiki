@@ -84,6 +84,16 @@ isrsrv-script install
 
 [[Manual installation]]
 
+[[Script configuration]]
+
+[[Tmpfs configuration]]
+
+[[Steam configuration]]
+
+[[Discord configuration]]
+
+[[Email configuration]]
+
 [[Changelog]]
 
 [[Nspawn]]
