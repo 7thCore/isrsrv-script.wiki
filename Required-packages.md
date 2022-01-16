@@ -46,6 +46,16 @@ Install these packages if you're doing a manual instalaltion. Instructions are d
 
 [[Manual installation]]
 
+[[Script configuration]]
+
+[[Tmpfs configuration]]
+
+[[Steam configuration]]
+
+[[Discord configuration]]
+
+[[Email configuration]]
+
 [[Changelog]]
 
 [[Nspawn]]
