@@ -47,6 +47,16 @@ sudo pacman -Syu bash coreutils sudo grep sed awk curl rsync findutils cabextrac
 
 [[Manual installation]]
 
+[[Script configuration]]
+
+[[Tmpfs configuration]]
+
+[[Steam configuration]]
+
+[[Discord configuration]]
+
+[[Email configuration]]
+
 [[Changelog]]
 
 [[Nspawn]]
