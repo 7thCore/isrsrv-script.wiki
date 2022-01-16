@@ -1,3 +1,7 @@
+This is optional. You can skip this and the script will use it's default values (tmpfs being disabled).
+
+-------------------------
+
 # Using the script
 
 Run the script with root privliges and follow the instructions:
