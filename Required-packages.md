@@ -1,4 +1,8 @@
-Install these if you're doing a manual instalaltion:
+Install these packages if you're doing a manual instalaltion. Instructions are detailed on the following pages:
+
+[[Pre-installation (Arch based)]]
+
+[[Pre-installation (Debian based)]]
 
 -------------------------
 
