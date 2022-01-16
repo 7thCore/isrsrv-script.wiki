@@ -1,6 +1,8 @@
-# Enable 32 bit packages
+# Arch
 
-If you haven't already, uncomment these lines in `/etc/pacman.conf`:
+Enable 32 bit packages (if you haven't already):
+
+Uncomment these lines in `/etc/pacman.conf`:
 
 ```
 [multilib]
