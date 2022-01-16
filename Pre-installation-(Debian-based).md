@@ -88,6 +88,16 @@ sudo apt-get install bash coreutils sudo grep sed gawk curl rsync findutils cabe
 
 [[Manual installation]]
 
+[[Script configuration]]
+
+[[Tmpfs configuration]]
+
+[[Steam configuration]]
+
+[[Discord configuration]]
+
+[[Email configuration]]
+
 [[Changelog]]
 
 [[Nspawn]]
