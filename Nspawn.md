@@ -247,6 +247,24 @@ That should be it. Now you can log in the container with executing `maxhinectl s
 
 -------------------------
 
-[[Home]]
+**Table of contents**
+
+[[Features]]
+
+[[Available commands]]
+
+[[Required packages]]
+
+[[Pre-installation (Arch based)]]
+
+[[Pre-installation (Debian based)]]
+
+[[Package based installation]]
+
+[[Manual installation]]
+
+[[Changelog]]
+
+[[Nspawn]]
 
 -------------------------
