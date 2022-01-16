@@ -335,7 +335,7 @@ Existing users need to update the script and execute the following parameters to
 
 -------------------------
 
-# Table of contents
+**Table of contents**
 
 [[Features]]
 
@@ -350,6 +350,16 @@ Existing users need to update the script and execute the following parameters to
 [[Package based installation]]
 
 [[Manual installation]]
+
+[[Script configuration]]
+
+[[Tmpfs configuration]]
+
+[[Steam configuration]]
+
+[[Discord configuration]]
+
+[[Email configuration]]
 
 [[Changelog]]
 
