@@ -1,3 +1,5 @@
+[[Home]]
+
 [[Features]]
 
 [[Available commands]]
