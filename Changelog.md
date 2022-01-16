@@ -10,7 +10,7 @@
 
 - Tmpfs, steam, discord and email configurations all have their seperate functions for configuring, but are optional
 
-- Any functions that require root access are removed apart from the email and tmpfs functions due to them needing access to /etc however manual configuration can be done without the script's intervention to wich detailed instructions will be on github. Those functions can also be executed without root permissions to generate the conf files for the script
+- Any functions that require root access are removed apart from the email and tmpfs functions due to them needing access to /etc however manual configuration can be done without the script's intervention to wich detailed instructions are available on the wiki. Those functions can also be executed without root permissions to generate the conf files for the script
 
 - Packages have dependancies listed that will be auto installed with the package
 
