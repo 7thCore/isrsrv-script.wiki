@@ -50,7 +50,7 @@
 
 -------------------------
 
-# Table of contents
+**Table of contents**
 
 [[Features]]
 
@@ -65,6 +65,16 @@
 [[Package based installation]]
 
 [[Manual installation]]
+
+[[Script configuration]]
+
+[[Tmpfs configuration]]
+
+[[Steam configuration]]
+
+[[Discord configuration]]
+
+[[Email configuration]]
 
 [[Changelog]]
 
