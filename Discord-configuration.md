@@ -1,4 +1,4 @@
-This is optional. You can skip this and the script will use it's default values (discord being disabled).
+This is optional. You can skip this and the script will use it's default values (discord integration being disabled).
 
 -------------------------
 
