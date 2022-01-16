@@ -1,4 +1,4 @@
-This is optional. You can skip this and the script will use it's default values (SteamCMD being disabled).
+This is optional. You can skip this and the script will use it's default values (SteamCMD integration being disabled).
 
 -------------------------
 
