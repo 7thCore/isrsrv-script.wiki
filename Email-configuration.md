@@ -11,7 +11,7 @@ You can run this function with root privileges so the script can add the postfix
 Run the script with root privliges and follow the instructions:
 
 ```
-sudo isrsrv config_email
+sudo isrsrv-script config_email
 ```
 
 -------------------------
