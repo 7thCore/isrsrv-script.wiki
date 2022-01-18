@@ -1,5 +1,7 @@
 This is optional. You can skip this and the script will use it's default values (tmpfs being disabled).
 
+You can run this function with root privileges so the script can add the tmpfs line to `/etc/fstab` or it can be executed with the isrsrv user to only change the value in the script's configuration file but you will have to add the tmpfs line to `/etc/fstab` manually.
+
 -------------------------
 
 # Using the script
@@ -7,7 +9,7 @@ This is optional. You can skip this and the script will use it's default values 
 Run the script with root privliges and follow the instructions:
 
 ```
-sudo isrsrv install_tmpfs
+sudo isrsrv config_tmpfs
 ```
 
 -------------------------
