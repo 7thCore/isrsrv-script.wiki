@@ -6,10 +6,12 @@ This is optional. You can skip this and the script will use it's default values 
 
 To use the email function for instance with a gmail account you have to enable two factor authentication on gmail and then create an application password for it.
 
+You can run this function with root privileges so the script can add the postfix configuration to `/etc/postfix/main.cf` and `/etc/postfix/sasl_passwd` or it can be executed with the isrsrv user to only change the configuration values in the script's email configuration file but you will have to add the configuration to `/etc/postfix/main.cf` and `/etc/postfix/sasl_passwd` manually.
+
 Run the script with root privliges and follow the instructions:
 
 ```
-sudo isrsrv install_email
+sudo isrsrv config_email
 ```
 
 -------------------------
