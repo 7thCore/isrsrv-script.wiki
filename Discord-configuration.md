@@ -1,5 +1,7 @@
 This is optional. You can skip this and the script will use it's default values (discord integration being disabled).
 
+You can run this function again to reconfigure, enable or disable Discord integration.
+
 -------------------------
 
 # Using the script
