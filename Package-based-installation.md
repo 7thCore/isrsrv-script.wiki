@@ -24,7 +24,7 @@ All the required packages are listed as dependacies in the script package and th
 
 ```
 sudo -i -u isrsrv
-isrsrv-script install
+isrsrv-script config_script
 ```
 
 -------------------------
