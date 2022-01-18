@@ -1,6 +1,6 @@
 This is optional. You can skip this and the script will use it's default values (SteamCMD integration being disabled).
 
-You can run this function again to reconfigure, enable or disable the SteamCMD integration.
+You can run this function again to reconfigure, enable or disable SteamCMD integration.
 
 -------------------------
 
