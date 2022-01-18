@@ -25,6 +25,8 @@ This script creates a new non-sudo enabled user.. It installs systemd services f
 
 [[Manual installation]]
 
+[[Post-installation]]
+
 [[Script configuration]]
 
 [[Tmpfs configuration]]
@@ -34,8 +36,6 @@ This script creates a new non-sudo enabled user.. It installs systemd services f
 [[Discord configuration]]
 
 [[Email configuration]]
-
-[[Post installation]]
 
 [[Changelog]]
 
