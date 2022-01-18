@@ -1,5 +1,7 @@
 This is optional. You can skip this and the script will use it's default values (SteamCMD integration being disabled).
 
+You can run this function again to reconfigure, enable or disable the SteamCMD integration.
+
 -------------------------
 
 # Using the script
@@ -7,7 +9,7 @@ This is optional. You can skip this and the script will use it's default values 
 Login to the isrsrv user, run the script and follow the instructions:
 
 ```
-isrsrv install_steam
+isrsrv config_steam
 ```
 
 -------------------------
