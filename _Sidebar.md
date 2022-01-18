@@ -24,6 +24,8 @@
 
 [[Email configuration]]
 
+[[Post installation]]
+
 [[Changelog]]
 
 [[Nspawn]]
