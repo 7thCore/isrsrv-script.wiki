@@ -14,6 +14,8 @@
 
 [[Manual installation]]
 
+[[Post-installation]]
+
 [[Script configuration]]
 
 [[Tmpfs configuration]]
@@ -23,8 +25,6 @@
 [[Discord configuration]]
 
 [[Email configuration]]
-
-[[Post installation]]
 
 [[Changelog]]
 
