@@ -39,7 +39,7 @@ steamguard_cli=0
 You can download the game with SteamCMD by executing the following command:
 
 ```
-steamcmd +login <user-name-without-brackets> <password-without-brackets> +force_install_dir /srv/isrsrv/server/drive_c/Games/InterstellarRift +app_update 363360 validate +quit
+steamcmd +@sSteamCmdForcePlatformType windows +force_install_dir /srv/isrsrv/server/drive_c/Games/InterstellarRift +login <user-name-without-brackets> <password-without-brackets> +app_update 363360 validate +quit
 ```
 
 -------------------------
