@@ -9,7 +9,7 @@ You can run this function again to reconfigure, enable or disable SteamCMD integ
 Login to the isrsrv user, run the script and follow the instructions:
 
 ```
-isrsrv config_steam
+isrsrv-script config_steam
 ```
 
 -------------------------
