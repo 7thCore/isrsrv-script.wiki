@@ -47,7 +47,7 @@ script_tmpfs=1
 Reload user services:
 
 ```
-isrsrv reload_services
+isrsrv-script reload_services
 ```
 
 -------------------------
