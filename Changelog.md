@@ -1,3 +1,9 @@
+# Update 2022-01-24
+
+- fixed save deletion function
+
+-------------------------
+
 # Update 2022-01-21
 
 - Fixed tmpfs services looking for the correct mount point service
