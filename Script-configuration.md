@@ -24,6 +24,7 @@ script_bckp_delold=7
 script_log_delold=7
 script_log_game_delold=7
 script_dump_game_delold=7
+script_update_ignore_failed_startups=0
 script_timeout_save=120
 ```
 

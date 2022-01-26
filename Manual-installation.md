@@ -5,11 +5,10 @@ Log in to your server with ssh and execute:
 git clone https://github.com/7thCore/isrsrv-script
 ```
 
-Copy the two isrsrv scripts to /usr/bin
+Copy the isrsrv script to /usr/bin
 
 ```
 cp ./isrsrv-script.bash /usr/bin/isrsrv-script
-cp ./isrsrv-commands.bash /usr/bin/isrsrv-commands
 ```
 
 # User and folder structure creation
