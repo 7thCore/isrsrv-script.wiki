@@ -18,14 +18,13 @@ These are the default values for the script configuration:
 /srv/isrsrv/config/isrsrv-script.conf
 ```
 ```
-script_tmpfs=0
-script_commands=0
 script_bckp_delold=7
 script_log_delold=7
 script_log_game_delold=7
 script_dump_game_delold=7
 script_update_ignore_failed_startups=0
 script_timeout_save=120
+script_tmpfs_space=90
 ```
 
 -------------------------
